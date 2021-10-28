@@ -1,6 +1,8 @@
 # Typography
 
-To specify a typekit for a book, add the `nb_type` custom field and add the typekit codes. Currently, they're as follows:
+## Typekits
+
+Typekits load a set of webfonts. To specify a typekit for a book, add the `nb_type` custom field and add the typekit codes. Currently, they're as follows:
 
 - `besley`
 - `cutive-mono`
