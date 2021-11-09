@@ -1,7 +1,7 @@
 # Custom fields
 
-* `nb_dimensions`: _string
- * eeee
+* `nb_dimensions`: _string_
+  * eeee
 
 # Typography
 
