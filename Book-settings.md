@@ -1,7 +1,14 @@
 # Custom fields
 
 * `nb_dimensions`: _string_
-  * eeee
+  * `landscape` - Wide pages
+  * `portrait` - Tall pages
+  * `horiz-photo` - Fit to landscape photos
+  * `vert-photo` - Fit to portrait photos
+* `nb_stylekit`: Loads a stylesheet containing typographic styling.
+  * `minipax-hkgrotesk`
+  * `cutive`
+
 
 # Typography
 
